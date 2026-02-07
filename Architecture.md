@@ -4,7 +4,8 @@ High-level flow for the project.
 
 ## Core flow
 
-- CLI commands in `aoe2api.py` parse args and call `fetch_endpoint`.
+- CLI commands in `aoe2api.py` parse args and call endpoint-specific functions.
+- `download_replay` combines `fetch_replay` and `save_replay` into one step.
 - `fetch_endpoint` builds a GET or POST request based on the endpoint map.
 - `save_replay` writes ZIPs to disk and optionally unzips and deletes the ZIP.
 

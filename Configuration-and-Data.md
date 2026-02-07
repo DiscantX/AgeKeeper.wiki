@@ -10,8 +10,9 @@ Edit defaults in `aoe2api.py`:
 - `game` game key (default: `age2`).
 - `profile_id` default profile ID used in sample calls.
 - `match_id` default match ID used in sample calls.
-- `unzip` whether to unzip downloaded replay ZIPs.
-- `remove_zip` whether to delete the ZIP after extraction.
+- `match_type` default match type for player stats and match list calls (default: `3`).
+- `unzip` whether to unzip downloaded replay ZIPs (default: `False`).
+- `remove_zip` whether to delete the ZIP after extraction (default: `False`).
 - `headers` default headers for API requests.
 
 Edit defaults in `replay_scraper.py`:
